@@ -3,10 +3,10 @@
 ## package.json
 `"scripts": {
     "react-dev": "webpack -d --watch",
- },`
+ }`
 
 ## webpack.config.js
-`var path = require('path');
+```var path = require('path');
 var SRC_DIR = path.join(__dirname, '/client/src');
 var DIST_DIR = path.join(__dirname, '/client/dist');
 
@@ -28,10 +28,11 @@ module.exports = {
       }
     ]
   }
-};`
+};
+```
 
 ## html
-`<!DOCTYPE html>
+```<!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
@@ -43,4 +44,5 @@ module.exports = {
     <div id="app"></div>
     <script type="text/javascript" src="bundle.js"></script>
 </body>
-</html>`
+</html>
+```
