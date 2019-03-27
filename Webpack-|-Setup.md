@@ -5,6 +5,17 @@
     "react-dev": "webpack -d --watch",
  }`
 
+### with babel
+```
+"devDependencies": {
+    "babel-core": "^6.23.1",
+    "babel-loader": "^6.3.2",
+    "babel-preset-es2015": "^6.22.0",
+    "babel-preset-react": "^6.23.0",
+    "webpack": "^2.2.1"
+  }
+```
+
 ## webpack.config.js
 ```var path = require('path');
 var SRC_DIR = path.join(__dirname, '/client/src');
